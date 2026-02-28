@@ -256,6 +256,7 @@ YAML is a configuration format similar to JSON.
 * [Amazon ALEXA](https://github.com/KayLerch/alexa-skills-kit-tellask-java#prepare-your-utterance-yaml-file)
 * [ANSIBLE ansible uses YAML](https://github.com/ansible/ansible)
 * [Code Beautify](http://codebeautify.org/yaml-to-json-xml-csv)
+* [DRF (Decision Reasoning Format)](https://github.com/reasoning-formats/reasoning-formats) - A vendor-neutral, machine-readable YAML/JSON format for representing technical decisions with explicit reasoning, assumptions, and trade-offs.
 * [Dynamic YAML -- childish](https://github.com/childsish/dynamic-yaml)
 * [Go language](https://github.com/go-yaml/yaml) golang-specific
 * [Heat Openstack](https://wiki.openstack.org/wiki/Heat/YAMLTemplates)
