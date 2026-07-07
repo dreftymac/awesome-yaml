@@ -256,6 +256,7 @@ YAML is a configuration format similar to JSON.
 * [Amazon ALEXA](https://github.com/KayLerch/alexa-skills-kit-tellask-java#prepare-your-utterance-yaml-file)
 * [ANSIBLE ansible uses YAML](https://github.com/ansible/ansible)
 * [Code Beautify](http://codebeautify.org/yaml-to-json-xml-csv)
+* [PDF Mavericks YAML to JSON](https://pdfmavericks.com/yaml-to-json) client-side bidirectional converter, no upload
 * [Dynamic YAML -- childish](https://github.com/childsish/dynamic-yaml)
 * [Go language](https://github.com/go-yaml/yaml) golang-specific
 * [Heat Openstack](https://wiki.openstack.org/wiki/Heat/YAMLTemplates)
