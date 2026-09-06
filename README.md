@@ -242,6 +242,7 @@ YAML is a configuration format similar to JSON.
 * [yay](https://github.com/yaybu/yay)
 * [YAML Syntax Checker (Linter)](http://yamllint.readthedocs.io/en/latest/quickstart.html#installing-yamllint)
     * https://www.maxoberberger.net/blog/2017/04/yaml-syntaxcheck.html
+* [zig](https://github.com/npmonster/yayl)
 
 ## People
 <!--- id="dmid://uu086bintt1634232x011xlink" --->
