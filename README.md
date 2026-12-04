@@ -307,6 +307,7 @@ YAML is a configuration format similar to JSON.
 <!--- id="dmid://uu086bintt1634232x017xlink" --->
 
 * [AdaYaml Transforms](https://ada.yaml.io/trans)
+* [BestJSON YAML to JSON](https://bestjson.com/yaml-to-json) - Free browser converter for YAML/YML to formatted JSON, with local processing.
 * [dasel](https://github.com/tomwright/dasel) - Query and update data structures using selectors from the command line. Comparable to [jq](https://github.com/stedlan/jq) / [yq](https://github.com/kislyuk/yq) but supports JSON, YAML, TOML and XML with zero runtime dependencies.
 * [DDG Search](https://duckduckgo.com/?q=YAML+transformation)
 * [Online transformation tools](https://www.browserling.com/tools/xml-to-yaml)
